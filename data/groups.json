@@ -1,5 +1,23 @@
 [
   {
+    "id": "generative-music-modular-eurorack-synthesizers-hub-discord-20",
+    "title": "Audio Engineering Collective Discord",
+    "platform": "Discord",
+    "category": "Mix & Master",
+    "memberCount": "44,000+ members",
+    "description": "Mix critique channels, reference track comparisons, and monitoring acoustic discussions.",
+    "joinUrl": "https://discord.gg/audioengineering",
+    "tags": [
+      "audio",
+      "mastering",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "generative-music-modular-eurorack-synthesizers-hub-discord-19",
     "title": "Modular Synth Enthusiasts Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -355,23 +373,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-11-18"
-  },
-  {
-    "id": "generative-music-modular-eurorack-synthesizers-hub-discord-20",
-    "title": "Audio Engineering Collective Discord",
-    "platform": "Discord",
-    "category": "Mix & Master",
-    "memberCount": "44,000+ members",
-    "description": "Mix critique channels, reference track comparisons, and monitoring acoustic discussions.",
-    "joinUrl": "https://discord.gg/audioengineering",
-    "tags": [
-      "audio",
-      "mastering",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "generative-music-modular-eurorack-synthesizers-hub-discord-21",
